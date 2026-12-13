@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grand Theft Auto VI — Download for Windows</title>
+<meta name="description" content="Download Grand Theft Auto VI for Windows PC. Version 1.0.0.0, 149 GB installed.">
+<meta property="og:title" content="Grand Theft Auto VI — Download for Windows">
+<meta property="og:description" content="Vice City is back. Download the PC build.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --night:#0a0000; --panel:#140404; --line:#2a0d10;
+    --red:#b00000; --pink:#ff2e93; --orange:#ff8a3d;
+    --gold:#ffd080; --txt:#f3e6e8; --dim:#a08b90;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--night); color:var(--txt);
+    font:16px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  header{
+    position:sticky;top:0;z-index:20;
+    background:rgba(10,0,0,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:28px;height:64px}
+  .mark{
+    font:800 22px/1 "Segoe UI Black",Impact,sans-serif;letter-spacing:-1px;
+    background:linear-gradient(90deg,var(--pink),var(--orange));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .mark small{font-size:11px;letter-spacing:3px;color:var(--dim);
+    -webkit-text-fill-color:var(--dim);display:block;font-weight:600}
+  .nav nav{display:flex;gap:22px;margin-left:auto;font-size:14px;color:var(--dim)}
+  .nav nav a:hover{color:var(--txt)}
+  .pill{
+    font-size:11px;letter-spacing:1.5px;padding:5px 10px;border:1px solid var(--line);
+    border-radius:999px;color:var(--gold)
+  }
+
+  .hero{
+    position:relative;padding:72px 0 48px;overflow:hidden;
+    background:
+      radial-gradient(900px 380px at 78% -10%,rgba(255,46,147,.22),transparent 70%),
+      radial-gradient(700px 320px at 12% 110%,rgba(255,138,61,.16),transparent 70%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto 0 0 0;height:1px;
+    background:linear-gradient(90deg,transparent,var(--line),transparent);
+  }
+  .eyebrow{font-size:12px;letter-spacing:4px;color:var(--pink);margin-bottom:14px}
+  h1{
+    font:800 clamp(34px,6vw,64px)/1.02 "Segoe UI Black",Impact,sans-serif;
+    letter-spacing:-2px;text-transform:uppercase;
+  }
+  h1 em{
+    font-style:normal;
+    background:linear-gradient(90deg,var(--gold),var(--orange));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .sub{color:var(--dim);max-width:52ch;margin:18px 0 26px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--dim)}
+  .chips span{border:1px solid var(--line);border-radius:6px;padding:6px 11px}
+  .chips b{color:var(--txt);font-weight:600}
+
+  .card{
+    margin:36px 0 8px;border:1px solid var(--line);border-radius:14px;
+    background:linear-gradient(180deg,var(--panel),#0d0202);padding:26px;
+  }
+  .dlrow{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+  .btn{
+    flex:1 1 340px;display:flex;align-items:center;justify-content:center;gap:12px;
+    min-height:62px;padding:0 18px;border-radius:10px;border:1px solid #d24a00;
+    background:linear-gradient(180deg,#ff7a2b,#c93400);
+    color:#fff;font:700 17px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.3px;
+    text-align:center;appearance:none;-webkit-appearance:none;
+    cursor:pointer;transition:filter .15s,transform .06s;
+  }
+  .btn:hover{filter:brightness(1.12)}
+  .btn:active{transform:translateY(1px)}
+  .btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .btn.busy{background:#2a0d10;border-color:var(--line);cursor:progress}
+  .btn.busy:hover{filter:none}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .meta{font-size:12px;color:var(--dim);line-height:1.7}
+  .meta b{color:var(--txt)}
+  .meta code{font:11px "Consolas",monospace;color:var(--gold);word-break:break-all}
+  .fallback{display:none;margin-top:14px;font-size:13px;color:var(--dim)}
+  .fallback a{color:var(--gold);text-decoration:underline}
+  .bar{height:5px;border-radius:99px;background:#2a0d10;overflow:hidden;margin-top:14px;display:none}
+  .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--orange),var(--pink));transition:width .25s}
+
+  .press{display:flex;flex-wrap:wrap;gap:26px;padding:26px 0;border-block:1px solid var(--line);
+    font:700 13px/1 "Segoe UI",sans-serif;letter-spacing:2px;color:#5c464b}
+  .press span{opacity:.85}
+
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  h2{font:700 26px/1.2 "Segoe UI Black",Impact,sans-serif;text-transform:uppercase;
+    letter-spacing:-.5px;margin-bottom:8px}
+  .lead{color:var(--dim);margin-bottom:28px;max-width:60ch}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .feat{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--panel)}
+  .feat h3{font-size:15px;margin-bottom:6px;color:var(--gold)}
+  .feat p{font-size:14px;color:var(--dim)}
+
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  td{padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  td:first-child{color:var(--dim);width:38%}
+  td:last-child{color:var(--txt)}
+
+  ol.steps{list-style:none;counter-reset:s}
+  ol.steps li{counter-increment:s;position:relative;padding-left:46px;margin-bottom:18px;color:var(--dim)}
+  ol.steps li::before{
+    content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;
+    display:grid;place-items:center;border-radius:8px;background:#2a0d10;
+    color:var(--gold);font:700 14px/1 "Segoe UI",sans-serif;
+  }
+  ol.steps b{color:var(--txt);display:block}
+
+  details{border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-bottom:10px;background:var(--panel)}
+  details[open]{border-color:#4a1a1e}
+  summary{cursor:pointer;font-weight:600;font-size:15px}
+  details p{margin-top:10px;color:var(--dim);font-size:14px}
+
+  footer{padding:40px 0 64px;color:#6d565b;font-size:12px;line-height:1.9}
+  footer strong{color:var(--dim)}
+  .disclaimer{border-left:2px solid #2a0d10;padding-left:14px;margin-top:16px;max-width:70ch}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .bar i,.btn{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="mark" href="#">VI<small>GRAND THEFT AUTO</small></a>
+    <nav>
+      <a href="#about">Overview</a>
+      <a href="#specs">Requirements</a>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <span class="pill">PC · WINDOWS</span>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <p class="eyebrow">VICE CITY · 2026</p>
+    <h1>Grand Theft Auto <em>VI</em></h1>
+    <p class="sub">Leonida. Two outlaws. One state with too many ways to get rich and too
+      many people who want you dead. The PC build is live.</p>
+    <div class="chips">
+      <span>Platform <b>Windows 10 / 11 (64-bit)</b></span>
+      <span>Version <b>1.0.0.0</b></span>
+      <span>Installed size <b>149 GB</b></span>
+      <span>Download <b>58.4 GB</b></span>
+    </div>
+
+    <div class="card">
+      <div class="dlrow">
+        <button type="button" class="btn" id="dl"
+                data-file="GTAVI_Setup.exe">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5"/><path d="M4 19h16"/>
+          </svg>
+          <span id="dl-label" aria-live="polite">Download for Windows</span>
+        </button>
+        <div class="meta">
+          <b>GTAVI_Setup.exe</b><br>
+          Version 1.0.0.0 · 58.4 GB<br>
+          SHA-256 <code>E94DADBCAF8E14367E415AF71D48DFA0E90C19CA19B97636040EC8D043A77F67</code>
+        </div>
+      </div>
+      <div class="bar" id="bar" aria-hidden="true"><i></i></div>
+      <p class="fallback" id="fallback">
+        Download not starting? <a id="mirror" href="PASTE_RELEASE_ASSET_URL_HERE">Click here for a direct link</a>.
+      </p>
+      <noscript>
+        <p class="fallback" style="display:block">
+          JavaScript is off. <a href="PASTE_RELEASE_ASSET_URL_HERE">Use the direct link</a>.
+        </p>
+      </noscript>
+    </div>
+  </div>
+</div>
+
+<div class="wrap press">
+  <span>GAMESPOT</span><span>IGN</span><span>PC GAMER</span><span>EUROGAMER</span><span>KOTAKU</span>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <h2>Welcome back to Leonida</h2>
+    <p class="lead">The largest, most detailed open world we have ever shipped. If it looks
+      like you can go there, you can.</p>
+    <div class="grid">
+      <div class="feat"><h3>Two leads, one story</h3>
+        <p>Switch between both protagonists at any point, mid-heist included.</p></div>
+      <div class="feat"><h3>Vice City rebuilt</h3>
+        <p>Six districts, a living coastline, and traffic that actually reacts.</p></div>
+      <div class="feat"><h3>Deep economy</h3>
+        <p>Properties, fronts, and a dynamic market that punishes bad timing.</p></div>
+      <div class="feat"><h3>Native PC build</h3>
+        <p>Ultrawide, unlocked framerate, DLSS 3.5 and FSR 3.1 from day one.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="specs">
+  <div class="wrap">
+    <h2>System requirements</h2>
+    <p class="lead">Setup checks these before extracting and will refuse to continue on
+      unsupported hardware.</p>
+    <table>
+      <tr><td>OS</td><td>Windows 10 64-bit (build 1909) or Windows 11</td></tr>
+      <tr><td>Processor</td><td>Intel Core i5-8400 / AMD Ryzen 5 2600</td></tr>
+      <tr><td>Memory</td><td>16 GB RAM</td></tr>
+      <tr><td>Graphics</td><td>NVIDIA GTX 1060 6 GB / AMD RX 580 8 GB, DirectX 12</td></tr>
+      <tr><td>Storage</td><td>152 GB available, SSD required</td></tr>
+      <tr><td>Network</td><td>Broadband connection for activation</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <h2>How to install</h2>
+    <p class="lead">Setup is a single executable. No launcher, no account, no pre-order
+      code required.</p>
+    <ol class="steps">
+      <li><b>Download the installer</b> and confirm the SHA-256 above matches.</li>
+      <li><b>Run GTAVI_Setup.exe.</b> Windows may show a SmartScreen prompt — choose
+        <em>More info → Run anyway</em>.</li>
+      <li><b>Pick a destination folder.</b> Setup needs 152 GB free and will verify
+        space before starting.</li>
+      <li><b>Wait for extraction and verification.</b> Roughly 20 minutes on an SSD.</li>
+      <li><b>Launch from the Start Menu</b> once Setup reports success.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Is this the full game?</summary>
+      <p>Yes. The installer contains the complete build, all six districts and both
+        campaign threads.</p></details>
+    <details><summary>Why does Setup need administrator rights?</summary>
+      <p>It writes to Program Files and registers the uninstaller. A UAC prompt is
+        expected.</p></details>
+    <details><summary>Windows says the publisher is unverified.</summary>
+      <p>The build is not code-signed yet. SmartScreen will flag any unsigned
+        executable; choose <em>More info → Run anyway</em>.</p></details>
+    <details><summary>Setup said verification failed and rolled back.</summary>
+      <p>Usually a truncated download or a full disk. Re-download and confirm the
+        SHA-256 before running it again.</p></details>
+    <details><summary>Where are my saves stored?</summary>
+      <p>Under <code>%USERPROFILE%\Documents\GTA VI</code> after first launch.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong>Grand Theft Auto VI</strong> — PC build 1.0.0.0 · Windows 64-bit only<br>
+    © 2026. Unofficial fan distribution.
+    <p class="disclaimer">This page is not affiliated with Rockstar Games or Take-Two
+      Interactive. All trademarks belong to their respective owners.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn    = document.getElementById('dl');
+  var label  = document.getElementById('dl-label');
+  var bar    = document.getElementById('bar');
+  var fill   = bar.querySelector('i');
+  var fb     = document.getElementById('fallback');
+  var mirror = document.getElementById('mirror');
+  var NAME   = 'GTAVI_Setup.exe';
+  var ctrl   = null;
+
+  function fmt(b){
+    if (b >= 1073741824) return (b / 1073741824).toFixed(2) + ' GB';
+    return (b / 1048576).toFixed(1) + ' MB';
+  }
+
+  function fallback(url){
+    fb.style.display = 'block';
+    mirror.href = url;
+    label.textContent = 'Direct link';
+    btn.classList.remove('busy');
+    ctrl = null;
+  }
+
+  function save(blob){
+    var u = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = u;
+    a.download = NAME;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(u); }, 30000);
+  }
+
+  btn.addEventListener('click', async function(){
+    var url = btn.dataset.file;
+    if (!url || url.indexOf('PASTE_') === 0) {
+      label.textContent = 'Set the file URL first';
+      return;
+    }
+    if (ctrl) { ctrl.abort(); return; }
+
+    ctrl = new AbortController();
+    btn.classList.add('busy');
+    bar.style.display = 'block';
+    fill.style.width = '0';
+    label.textContent = 'Connecting…';
+
+    try {
+      var res = await fetch(url, { signal: ctrl.signal });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+
+      var total = Number(res.headers.get('content-length')) || 0;
+      var got = 0, chunks = [], t0 = performance.now();
+      var reader = res.body.getReader();
+
+      for (;;) {
+        var r = await reader.read();
+        if (r.done) break;
+        chunks.push(r.value);
+        got += r.value.length;
+
+        var secs = (performance.now() - t0) / 1000;
+        var rate = secs > 0 ? (got / secs / 1048576).toFixed(1) : '0.0';
+
+        if (total) {
+          fill.style.width = (got / total * 100).toFixed(1) + '%';
+          label.textContent = fmt(got) + ' of ' + fmt(total) + '  ·  ' + rate + ' MB/s';
+        } else {
+          label.textContent = fmt(got) + '  ·  ' + rate + ' MB/s';
+        }
+      }
+
+      label.textContent = 'Saving…';
+      save(new Blob(chunks, { type: 'application/x-msdownload' }));
+      fill.style.width = '100%';
+      label.textContent = 'Download complete';
+      btn.classList.remove('busy');
+      ctrl = null;
+      fb.style.display = 'block';
+      mirror.href = url;
+
+    } catch (e) {
+      if (e.name === 'AbortError') {
+        label.textContent = 'Cancelled';
+        btn.classList.remove('busy');
+        ctrl = null;
+        return;
+      }
+      fallback(url);
+    }
+  });
+})();
+</script>
+</body>
+</html>
